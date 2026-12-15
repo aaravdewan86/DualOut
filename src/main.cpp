@@ -1,4 +1,4 @@
-﻿// DualOut - system tray utility that duplicates system audio to two to five playback endpoints.
+﻿// DualOut - system tray utility that duplicates system audio to two to six playback endpoints.
 #ifndef NOMINMAX
 #define NOMINMAX
 #endif
@@ -686,7 +686,7 @@ bool RegisterClasses() {
 }
 
 // Headless diagnostic: capture + render for 12 s and write a log to %TEMP%\DualOut-selftest.txt.
-// --selftest uses the first two devices; --selftest=2,0,4 picks up to five by position in the list.
+// --selftest uses the first two devices; --selftest=2,0,4 picks up to six by position in the list.
 // Like the app, it mutes the default device while streaming (unless picked) and restores it.
 int SelfTest(const wchar_t* args) {
     std::wstring out;

@@ -1,12 +1,12 @@
 # DualOut
 
-A small Windows system-tray utility that mirrors the system audio to **2 to 5 playback devices**
+A small Windows system-tray utility that mirrors the system audio to **2 to 6 playback devices**
 at once. It is a single native executable (about 300 KB) written in C++17 against Win32 and WASAPI,
 with no third-party libraries, no runtime to install and no driver.
 
 ## Features
 
-- Mirror system audio to 2–5 playback devices.
+- Mirror system audio to 2–6 playback devices.
 - Volume per output.
 - Delay per output, -500 to +500 ms in 5 ms steps, to line speakers up with each other.
   Double-click a delay slider to reset it to `0 ms`.

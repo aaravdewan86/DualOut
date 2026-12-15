@@ -3,7 +3,7 @@
 #include <string>
 #include <vector>
 
-constexpr int kMaxOutputs = 5;
+constexpr int kMaxOutputs = 6;
 
 struct DeviceInfo {
     std::wstring id;
