@@ -1,0 +1,31 @@
+# Build output (build.bat writes to build/, the README's CMake example to out/)
+build/
+out/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.res
+*.lib
+*.exp
+*.iobj
+*.ipdb
+
+# Settings DualOut writes next to its exe
+config.ini
+config.ini.tmp
+config.ini.bak
+
+# Logs, temporary and throwaway files
+*.log
+*.tmp
+*.bak
+*-selftest.txt
+trace*.txt
+/scratch/
+
+# Editor and tool folders
+.vs/
+.vscode/
+.claude/
+CMakeUserPresets.json
